@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julien Alexandre Bono, économiste</title>
+<meta name="description" content="Portfolio de Julien Alexandre Bono, économiste à Montréal : mémoire, note de politique et travaux de recherche.">
+<meta property="og:title" content="Julien Alexandre Bono, économiste">
+<meta property="og:description" content="Portfolio de Julien Alexandre Bono, économiste à Montréal : mémoire, note de politique et travaux de recherche.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FFFFFF;--band:#EEF2F6;--ink:#13202E;--text:#2A3644;--muted:#55606E;--accent:#1C4D8C;--accent-dark:#133A6B;--soft:#DCE6F2;--rule:#D5DCE4;--serif:"IBM Plex Serif",Georgia,serif;--sans:"IBM Plex Sans",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}
+a{color:var(--accent)}a:hover{color:var(--accent-dark)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--serif);color:var(--ink);font-weight:600;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;border-radius:6px;z-index:10}
+.skip:focus{left:12px}
+
+.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--rule)}
+.top-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;min-height:68px;padding-top:8px;padding-bottom:8px}
+.brand{font-family:var(--serif);font-weight:600;font-size:18px;color:var(--ink)}
+.top-r{display:flex;flex-wrap:wrap;align-items:center;gap:8px 26px}
+.top nav{display:flex;gap:4px 22px;flex-wrap:wrap}
+.top nav a{text-decoration:none;color:var(--text);font-size:15px;font-weight:500;padding:10px 0}
+.top nav a:hover{color:var(--accent)}
+.langs{display:flex;border:1px solid var(--rule);border-radius:999px;padding:3px}
+.lang{font:600 13px var(--sans);letter-spacing:.02em;min-width:44px;min-height:36px;border:0;border-radius:999px;background:transparent;color:var(--muted);cursor:pointer}
+.lang[aria-pressed="true"]{background:var(--ink);color:#fff}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:56px;align-items:end;padding-top:96px;padding-bottom:88px}
+.hero h1{font-size:clamp(44px,6.2vw,76px);line-height:1.02;letter-spacing:-.02em;font-weight:500}
+.role{margin:18px 0 0;font-size:20px;color:var(--accent);font-weight:500}
+.intro{margin:22px 0 0;font-size:19px;line-height:1.65;max-width:34em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:8px;border:1px solid var(--accent);color:var(--accent);background:#fff;font-weight:600;font-size:16px;text-decoration:none}
+.btn:hover{background:var(--soft);color:var(--accent-dark)}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--accent-dark);color:#fff}
+.facts{margin:0;background:var(--band);border-radius:14px;padding:26px 28px;display:grid;gap:16px}
+.facts div{display:grid;gap:2px}
+.facts dt{font-size:14px;color:var(--muted)}
+.facts dd{margin:0;font-weight:500;color:var(--ink);line-height:1.45}
+
+.work{background:var(--band);padding:88px 0 72px}
+.work h2,.skills h2,.contact h2{font-size:40px;letter-spacing:-.01em}
+.lead{margin:12px 0 0;max-width:40em;color:var(--muted)}
+.index{list-style:none;margin:36px 0 56px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.index a{display:flex;flex-direction:column;gap:6px;height:100%;padding:16px 18px;background:#fff;border:1px solid var(--rule);border-radius:10px;text-decoration:none;color:var(--ink)}
+.index a:hover{border-color:var(--accent)}
+.ik{font-size:13px;color:var(--accent);font-weight:600}
+.it{font-family:var(--serif);font-size:15.5px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+
+.proj{background:#fff;border-radius:16px;padding:44px 48px;margin-top:28px;border:1px solid var(--rule)}
+.proj-head{max-width:52em}
+.kind{display:inline-block;margin:0 0 14px;padding:4px 12px;border-radius:999px;background:var(--soft);color:var(--accent-dark);font-size:14px;font-weight:600}
+.proj h3{font-size:28px;line-height:1.25}
+.featured h3{font-size:34px}
+.where{margin:10px 0 0;color:var(--muted);font-size:15.5px}
+.proj-body{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:48px;margin-top:32px}
+.lbl{margin:0 0 6px;font-size:14px;font-weight:600;color:var(--muted)}
+.question{margin:0 0 26px;font-size:18px}
+.headline{margin:0 0 14px;font-family:var(--serif);font-size:27px;line-height:1.3;color:var(--ink);font-weight:500}
+.featured .headline{font-size:32px}
+.story p{max-width:38em}
+figure{margin:26px 0 0}
+figure img{width:100%;max-width:640px;height:auto;border:1px solid var(--rule);border-radius:10px}
+.sheet{align-self:start;background:var(--band);border-radius:12px;padding:24px 26px}
+.sheet-h{margin:0 0 14px;font-family:var(--serif);font-weight:600;color:var(--ink);font-size:17px}
+.sheet dl{margin:0;display:grid;gap:14px}
+.sheet dt{font-size:14px;font-weight:600;color:var(--accent-dark)}
+.sheet dd{margin:2px 0 0;font-size:15.5px;line-height:1.5}
+.pills{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.pills li{background:#fff;border:1px solid var(--rule);border-radius:6px;padding:2px 10px;font-size:14px;font-weight:500;color:var(--ink)}
+.proj-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:30px;padding-top:24px;border-top:1px solid var(--rule)}
+.muted{color:var(--muted);font-size:15px}
+
+.skills{padding-top:88px;padding-bottom:88px}
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:36px 40px;margin-top:32px}
+.skill-grid h3{font-size:19px;margin-bottom:8px}
+.skill-grid p{margin:0;font-size:16px}
+
+.contact{background:var(--ink);color:#D8E1EA;padding:80px 0}
+.contact h2{color:#fff}
+.contact p{margin:14px 0 0;font-size:18px}
+.contact-links{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:26px!important}
+.contact a{color:#fff;font-size:19px;text-underline-offset:4px}
+.contact a:hover{color:#B9CCE6}
+.contact :focus-visible{outline-color:#fff}
+.foot{background:var(--ink);color:#8C9AAA;font-size:14px;padding:0 0 32px}
+
+@media (max-width:860px){
+ .hero{grid-template-columns:1fr;gap:36px;padding-top:56px;padding-bottom:56px}
+ .proj{padding:28px 22px}
+ .proj-body{grid-template-columns:1fr;gap:28px}
+ .proj h3,.featured h3{font-size:24px}
+ .headline,.featured .headline{font-size:23px}
+ .work,.skills{padding-top:60px;padding-bottom:60px}
+ .work h2,.skills h2,.contact h2{font-size:32px}
+ .wrap{padding:0 20px}
+}
+@media (max-width:640px){
+ .top nav{display:none}
+ .top-in{flex-wrap:nowrap;min-height:60px}
+ .brand{font-size:16px}
+ .hero{padding-top:40px}
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#travaux">Aller aux travaux</a>
+<header class="top"><div class="wrap top-in">
+<span class="brand">Julien Alexandre Bono</span>
+<div class="top-r"><nav data-lang="fr" aria-label="Menu"><a href="#travaux">Travaux</a><a href="#competences">Compétences</a><a href="#contact">Contact</a></nav><nav data-lang="en" hidden aria-label="Menu"><a href="#travaux-en">Work</a><a href="#competences-en">Skills</a><a href="#contact-en">Contact</a></nav>
+<div class="langs" role="group" aria-label="Langue / Language">
+<button type="button" class="lang" data-set="fr" aria-pressed="true">FR</button>
+<button type="button" class="lang" data-set="en" aria-pressed="false">EN</button>
+</div></div></div></header>
+<main data-lang="fr" lang="fr">
+<section class="hero wrap">
+<div class="hero-text">
+<h1>Julien Alexandre Bono</h1>
+<p class="role">Économiste, M.Sc. économie appliquée (HEC Montréal, 2026)</p>
+<p class="intro">J&#x27;étudie comment les institutions, les règles fiscales et l&#x27;investissement façonnent la croissance, à partir de données que je construis et nettoie moi-même. Je cherche un premier poste d&#x27;économiste ou d&#x27;analyste à Montréal.</p>
+<div class="ctas"><a class="btn primary" href="mailto:julienbonopro@gmail.com">M&#x27;écrire</a><a class="btn" href="https://linkedin.com/in/julien-alexandre-bono" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="docs/CV_Julien_Alexandre_Bono.pdf" target="_blank" rel="noopener">Mon CV (PDF)</a></div>
+</div><dl class="facts"><div><dt>Disponible</dt><dd>Janvier 2027</dd></div><div><dt>Basé à</dt><dd>Montréal</dd></div><div><dt>En poste</dt><dd>Attaché de recherche, Centre sur la productivité et la prospérité</dd></div><div><dt>Outils</dt><dd>R, Python, SQL, Stata, Power BI</dd></div></dl>
+</section>
+<section class="work" id="travaux" aria-labelledby="travaux-h"><div class="wrap">
+<h2 id="travaux-h">Travaux</h2><p class="lead">Pour chaque travail : la question, ce qu&#x27;on en retient et la méthode. Les documents s&#x27;ouvrent en PDF ; le code R est disponible sur demande.</p>
+<ol class="index"><li><a href="#memoire"><span class="ik">Mémoire de maîtrise</span><span class="it">Confiance institutionnelle, réformes et performance économique : analyse comparative des économies post-soviétiques en transition</span></a></li><li><a href="#cpp"><span class="ik">Mandat de recherche</span><span class="it">La concurrence dans les marchés publics québécois</span></a></li><li><a href="#mexique"><span class="ik">Note de politique</span><span class="it">Mexico&#x27;s Greenfield FDI: Recovery in Value, Not in Volume</span></a></li><li><a href="#informel"><span class="ik">Rapport de recherche</span><span class="it">L&#x27;économie informelle et son impact sur les politiques fiscales : le Pérou et la Bolivie (2003-2023)</span></a></li><li><a href="#tb2"><span class="ik">Article</span><span class="it">Économie de défense du Bayraktar TB2 : modèle d&#x27;exportation du fleuron de l&#x27;industrie de défense de la Turquie</span></a></li></ol>
+<article class="proj featured" id="memoire" aria-labelledby="memoire-t">
+<div class="proj-head">
+<p class="kind">Mémoire de maîtrise</p>
+<h3 id="memoire-t">Confiance institutionnelle, réformes et performance économique : analyse comparative des économies post-soviétiques en transition</h3>
+<p class="where">HEC Montréal, avril 2026, évalué A. Direction : Bernard Gauthier</p>
+</div><div class="proj-body"><div class="story">
+<p class="lbl">La question</p><p class="question">La confiance des citoyens dans leurs institutions change-t-elle l&#x27;effet des réformes sur la croissance, dans les pays issus de l&#x27;ex-URSS ?</p>
+<p class="lbl">Ce qu'on en retient</p><p class="headline">La confiance dans les institutions soutient la croissance, de façon robuste, sur plus de trente ans de transition.</p><p>L&#x27;effet est plus net encore en 2016-2024. Une fois la confiance prise en compte, les réformes pèsent sur la croissance à court terme, ce qui cadre avec des coûts d&#x27;ajustement transitoires. Les résultats tiennent sur moyennes quinquennales et hors années de crise.</p>
+</div><aside class="sheet" aria-label="Fiche technique"><p class="sheet-h">Fiche technique</p><dl>
+<dt>Données</dt><dd>15 pays (13 dans les régressions), 1993-2024. World Values Survey, European Values Study, indicateurs de réforme de la BERD.</dd>
+<dt>Méthode</dt><dd>Panel à effets fixes pays et années, erreurs groupées par pays, interactions, tests d&#x27;hétérogénéité et de robustesse.</dd>
+<dt>Outils</dt><dd><ul class="pills"><li>R</li><li>fixest</li><li>tidyverse</li></ul></dd>
+</dl></aside></div><div class="proj-foot">
+<a class="btn primary" href="docs/Julien_Bono_Memoire_HEC_2026.pdf" target="_blank" rel="noopener">Lire le mémoire (PDF, 110 p.)</a>
+<span class="muted">Code R disponible sur demande</span>
+</div></article>
+<article class="proj" id="cpp" aria-labelledby="cpp-t">
+<div class="proj-head">
+<p class="kind">Mandat de recherche</p>
+<h3 id="cpp-t">La concurrence dans les marchés publics québécois</h3>
+<p class="where">Centre sur la productivité et la prospérité, HEC Montréal, depuis octobre 2026</p>
+</div><div class="proj-body"><div class="story">
+<p class="lbl">La question</p><p class="question">Les appels d&#x27;offres publics du Québec attirent-ils assez de soumissionnaires, et comment le mesurer proprement ?</p>
+<p class="lbl">Ce qu'on en retient</p><p class="headline">Une base unifiée des contrats publics québécois, pensée pour servir aux travaux futurs du Centre.</p><p>J&#x27;ai calculé des indicateurs de concurrence par catégorie et par année, vérifié et répliqué les résultats d&#x27;un rapport existant, puis contribué à une étude sur les appels d&#x27;offres en transport, destinée à être publiée.</p>
+</div><aside class="sheet" aria-label="Fiche technique"><p class="sheet-h">Fiche technique</p><dl>
+<dt>Données</dt><dd>Système électronique d&#x27;appel d&#x27;offres du Québec (SEAO), plusieurs fichiers sources appariés.</dd>
+<dt>Méthode</dt><dd>Nettoyage, appariement, contrôles de cohérence, indicateurs, réplication.</dd>
+<dt>Outils</dt><dd><ul class="pills"><li>R</li></ul></dd>
+</dl></aside></div><div class="proj-foot">
+<span class="muted">Travaux en cours pour le Centre : pas de document public pour l&#x27;instant.</span>
+</div></article>
+<article class="proj" id="mexique" aria-labelledby="mexique-t">
+<div class="proj-head">
+<p class="kind">Note de politique</p>
+<h3 id="mexique-t">Mexico&#x27;s Greenfield FDI: Recovery in Value, Not in Volume</h3>
+<p class="where">Juillet 2026, en anglais. Rédigée en temps limité pour un test écrit du Centre de développement de l&#x27;OCDE</p>
+</div><div class="proj-body"><div class="story">
+<p class="lbl">La question</p><p class="question">Les investissements directs étrangers (IDE) au Mexique ont-ils vraiment retrouvé leur niveau d&#x27;avant la pandémie ?</p>
+<p class="lbl">Ce qu'on en retient</p><p class="headline">En valeur, oui. En nombre de projets, non.</p><p>Les capitaux investis ont rebondi autour de 45,9 milliards USD en 2022, mais le Mexique comptait 527 projets en 2024 contre 634 en 2018. Les projets sont plus gros et plus concentrés : automobile et énergie, investisseurs américains, quelques États industriels. La note en tire des pistes pour élargir les retombées.</p>
+<figure><img src="docs/ide_mexique_fig2.png" alt="Graphique de la note : capitaux investis (barres) et nombre de projets (ligne), 2018-2025" loading="lazy" width="865" height="552"></figure>
+</div><aside class="sheet" aria-label="Fiche technique"><p class="sheet-h">Fiche technique</p><dl>
+<dt>Données</dt><dd>fDi Markets, projets greenfield au Mexique, 2018 à novembre 2025.</dd>
+<dt>Méthode</dt><dd>Assemblage et nettoyage de la base, agrégations par année, secteur, pays d&#x27;origine et État, deux graphiques.</dd>
+<dt>Outils</dt><dd><ul class="pills"><li>R</li><li>ggplot2</li></ul></dd>
+</dl></aside></div><div class="proj-foot">
+<a class="btn primary" href="docs/Julien_Bono_Note_IDE_Mexique.pdf" target="_blank" rel="noopener">Lire la note (PDF, 3 p.)</a>
+<span class="muted">Code R disponible sur demande</span>
+</div></article>
+<article class="proj" id="informel" aria-labelledby="informel-t">
+<div class="proj-head">
+<p class="kind">Rapport de recherche</p>
+<h3 id="informel-t">L&#x27;économie informelle et son impact sur les politiques fiscales : le Pérou et la Bolivie (2003-2023)</h3>
+<p class="where">HEC Montréal, avril 2025, avec Demen Toussaint et Malika Saloucou</p>
+</div><div class="proj-body"><div class="story">
+<p class="lbl">La question</p><p class="question">Combien l&#x27;informalité coûte-t-elle en recettes fiscales, et les réformes de formalisation ont-elles changé quelque chose ?</p>
+<p class="lbl">Ce qu'on en retient</p><p class="headline">Un point d&#x27;informalité en plus, c&#x27;est environ 0,25 point de recettes fiscales en moins, en part du PIB.</p><p>Ce résultat reste stable d&#x27;un modèle à l&#x27;autre. L&#x27;effet propre du régime fiscal simplifié péruvien n&#x27;est pas significatif : s&#x27;il agit, c&#x27;est plutôt de façon indirecte, et à condition d&#x27;institutions solides.</p>
+</div><aside class="sheet" aria-label="Fiche technique"><p class="sheet-h">Fiche technique</p><dl>
+<dt>Mon rôle</dt><dd>J&#x27;ai réalisé seul toute la partie quantitative : base de données, code, estimations et analyse des résultats.</dd>
+<dt>Données</dt><dd>Panel Pérou et Bolivie sur 21 ans : OIT, OCDE, Banque mondiale, indicateurs de gouvernance (WGI).</dd>
+<dt>Méthode</dt><dd>Moindres carrés ordinaires, effets fixes, différences en différences.</dd>
+<dt>Outils</dt><dd><ul class="pills"><li>Excel</li><li>R</li><li>plm</li><li>ggplot2</li></ul></dd>
+</dl></aside></div><div class="proj-foot">
+<a class="btn primary" href="docs/Julien_Bono_Economie_informelle_Perou_Bolivie.pdf" target="_blank" rel="noopener">Lire le rapport (PDF)</a>
+<span class="muted">Code R disponible sur demande</span>
+</div></article>
+<article class="proj" id="tb2" aria-labelledby="tb2-t">
+<div class="proj-head">
+<p class="kind">Article</p>
+<h3 id="tb2-t">Économie de défense du Bayraktar TB2 : modèle d&#x27;exportation du fleuron de l&#x27;industrie de défense de la Turquie</h3>
+<p class="where">2026, avec Noé Champain. Soumis à l&#x27;Institut Français des Mondes Eurasiatiques</p>
+</div><div class="proj-body"><div class="story">
+<p class="lbl">La question</p><p class="question">Pourquoi un drone moins performant que ses concurrents américains et israéliens domine-t-il les exportations mondiales de drones armés de moyenne altitude ?</p>
+<p class="lbl">Ce qu'on en retient</p><p class="headline">Sept mécanismes économiques, dont un seul qui ne se reproduit pas.</p><p>Rattrapage par des composants civils, apprentissage opérationnel rapide, grappe industrielle, soutien public, effet de démonstration, verrouillage sur le cycle de vie et rente politique. Les six premiers sont en partie transposables à d&#x27;autres puissances moyennes, le dernier ne l&#x27;est pas.</p>
+</div><aside class="sheet" aria-label="Fiche technique"><p class="sheet-h">Fiche technique</p><dl>
+<dt>Cadres</dt><dd>Rattrapage technologique, apprentissage par la pratique, avantage compétitif des nations (Porter), commerce stratégique, verrouillage.</dd>
+</dl></aside></div><div class="proj-foot">
+<span class="muted">Article en cours de relecture : texte disponible sur demande.</span>
+</div></article>
+</div></section>
+<section class="skills wrap" id="competences" aria-labelledby="competences-h"><h2 id="competences-h">Compétences et parcours</h2><div class="skill-grid">
+<div><h3>Données et programmation</h3><p>R (fixest, tidyverse), Python (pandas), SQL, Stata, SAS. Power BI (DAX), Excel avancé (Power Query, Power Pivot). Certifications Bloomberg Market Concepts et Spreadsheet Analysis.</p></div>
+<div><h3>Méthodes</h3><p>Économétrie de panel, effets fixes, différences en différences. Construction, nettoyage et appariement de bases de données. Notes de synthèse pour la décision.</p></div>
+<div><h3>Parcours</h3><p>M.Sc. économie appliquée, HEC Montréal (2024-2026). Baccalauréat en management, ICN Business School, avec un échange à l&#x27;ESG UQAM. Stages en contrôle de gestion chez Laffort et en banque chez Société Générale.</p></div>
+<div><h3>Langues</h3><p>Français et espagnol (langues maternelles), anglais courant, italien intermédiaire.</p></div>
+</div></section>
+<section class="contact" id="contact" aria-labelledby="contact-h"><div class="wrap"><h2 id="contact-h">Parlons-en</h2><p>Pour un poste, une question sur un de ces travaux ou le code, écrivez-moi.</p>
+<p class="contact-links"><a href="mailto:julienbonopro@gmail.com">julienbonopro@gmail.com</a><a href="https://linkedin.com/in/julien-alexandre-bono" target="_blank" rel="noopener">linkedin.com/in/julien-alexandre-bono</a></p></div></section>
+</main>
+<main data-lang="en" hidden lang="en">
+<section class="hero wrap">
+<div class="hero-text">
+<h1>Julien Alexandre Bono</h1>
+<p class="role">Economist, M.Sc. Applied Economics (HEC Montréal, 2026)</p>
+<p class="intro">I study how institutions, tax rules and investment shape growth, using data I build and clean myself. I am looking for a first role as an economist or analyst in Montréal.</p>
+<div class="ctas"><a class="btn primary" href="mailto:julienbonopro@gmail.com">Email me</a><a class="btn" href="https://linkedin.com/in/julien-alexandre-bono" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="docs/Resume_Julien_Bono.pdf" target="_blank" rel="noopener">My resume (PDF)</a></div>
+</div><dl class="facts"><div><dt>Available</dt><dd>January 2027</dd></div><div><dt>Based in</dt><dd>Montréal</dd></div><div><dt>Currently</dt><dd>Research associate, Centre sur la productivité et la prospérité</dd></div><div><dt>Tools</dt><dd>R, Python, SQL, Stata, Power BI</dd></div></dl>
+</section>
+<section class="work" id="travaux-en" aria-labelledby="travaux-en-h"><div class="wrap">
+<h2 id="travaux-en-h">Work</h2><p class="lead">For each piece: the question, the takeaway and the method. Documents open as PDFs; R code is available on request.</p>
+<ol class="index"><li><a href="#memoire-en"><span class="ik">Master&#x27;s thesis</span><span class="it">Institutional trust, reforms and economic performance: a comparative analysis of post-Soviet transition economies</span></a></li><li><a href="#cpp-en"><span class="ik">Research mandate</span><span class="it">Competition in Québec public procurement</span></a></li><li><a href="#mexique-en"><span class="ik">Policy note</span><span class="it">Mexico&#x27;s Greenfield FDI: Recovery in Value, Not in Volume</span></a></li><li><a href="#informel-en"><span class="ik">Research report</span><span class="it">The informal economy and its impact on fiscal policy: Peru and Bolivia (2003-2023)</span></a></li><li><a href="#tb2-en"><span class="ik">Article</span><span class="it">The defense economics of the Bayraktar TB2: the export model of Turkey&#x27;s flagship defense product</span></a></li></ol>
+<article class="proj featured" id="memoire-en" aria-labelledby="memoire-en-t">
+<div class="proj-head">
+<p class="kind">Master&#x27;s thesis</p>
+<h3 id="memoire-en-t">Institutional trust, reforms and economic performance: a comparative analysis of post-Soviet transition economies</h3>
+<p class="where">HEC Montréal, April 2026, graded A. Supervisor: Bernard Gauthier</p>
+</div><div class="proj-body"><div class="story">
+<p class="lbl">The question</p><p class="question">Does citizens&#x27; trust in their institutions change how reforms affect growth in the former Soviet countries?</p>
+<p class="lbl">The takeaway</p><p class="headline">Trust in institutions supports growth, robustly, over more than thirty years of transition.</p><p>The effect is even clearer in 2016-2024. Once trust is accounted for, reforms weigh on short-term growth, consistent with temporary adjustment costs. Results hold on five-year averages and without crisis years.</p>
+</div><aside class="sheet" aria-label="Fact sheet"><p class="sheet-h">Fact sheet</p><dl>
+<dt>Data</dt><dd>15 countries (13 in the regressions), 1993-2024. World Values Survey, European Values Study, EBRD reform indicators.</dd>
+<dt>Method</dt><dd>Panel with country and year fixed effects, country-clustered errors, interactions, heterogeneity and robustness tests.</dd>
+<dt>Tools</dt><dd><ul class="pills"><li>R</li><li>fixest</li><li>tidyverse</li></ul></dd>
+</dl></aside></div><div class="proj-foot">
+<a class="btn primary" href="docs/Julien_Bono_Memoire_HEC_2026.pdf" target="_blank" rel="noopener">Read the thesis (PDF, 110 p., in French)</a>
+<span class="muted">R code available on request</span>
+</div></article>
+<article class="proj" id="cpp-en" aria-labelledby="cpp-en-t">
+<div class="proj-head">
+<p class="kind">Research mandate</p>
+<h3 id="cpp-en-t">Competition in Québec public procurement</h3>
+<p class="where">Centre sur la productivité et la prospérité, HEC Montréal, since October 2026</p>
+</div><div class="proj-body"><div class="story">
+<p class="lbl">The question</p><p class="question">Do Québec&#x27;s public tenders attract enough bidders, and how can this be measured properly?</p>
+<p class="lbl">The takeaway</p><p class="headline">A unified database of Québec public contracts, built to serve the Centre&#x27;s future work.</p><p>I computed competition indicators by category and year, checked and replicated the results of an existing report, then contributed to a study on transportation tenders, intended for publication.</p>
+</div><aside class="sheet" aria-label="Fact sheet"><p class="sheet-h">Fact sheet</p><dl>
+<dt>Data</dt><dd>Québec&#x27;s electronic tendering system (SEAO), several matched source files.</dd>
+<dt>Method</dt><dd>Cleaning, matching, consistency checks, indicators, replication.</dd>
+<dt>Tools</dt><dd><ul class="pills"><li>R</li></ul></dd>
+</dl></aside></div><div class="proj-foot">
+<span class="muted">Ongoing work for the Centre: no public document yet.</span>
+</div></article>
+<article class="proj" id="mexique-en" aria-labelledby="mexique-en-t">
+<div class="proj-head">
+<p class="kind">Policy note</p>
+<h3 id="mexique-en-t">Mexico&#x27;s Greenfield FDI: Recovery in Value, Not in Volume</h3>
+<p class="where">July 2026. Written under time constraints for an OECD Development Centre written test</p>
+</div><div class="proj-body"><div class="story">
+<p class="lbl">The question</p><p class="question">Has foreign direct investment (FDI) in Mexico really returned to its pre-pandemic level?</p>
+<p class="lbl">The takeaway</p><p class="headline">In value, yes. In number of projects, no.</p><p>Capital investment rebounded to about USD 45.9 billion in 2022, but Mexico had 527 projects in 2024 against 634 in 2018. Projects are larger and more concentrated: automotive and energy, US investors, a few industrial states. The note draws policy options to spread the benefits.</p>
+<figure><img src="docs/ide_mexique_fig2.png" alt="Chart from the note: capital investment (bars) and number of projects (line), 2018-2025" loading="lazy" width="865" height="552"></figure>
+</div><aside class="sheet" aria-label="Fact sheet"><p class="sheet-h">Fact sheet</p><dl>
+<dt>Data</dt><dd>fDi Markets, greenfield projects in Mexico, 2018 to November 2025.</dd>
+<dt>Method</dt><dd>Assembling and cleaning the database, aggregation by year, sector, source country and state, two charts.</dd>
+<dt>Tools</dt><dd><ul class="pills"><li>R</li><li>ggplot2</li></ul></dd>
+</dl></aside></div><div class="proj-foot">
+<a class="btn primary" href="docs/Julien_Bono_Note_IDE_Mexique.pdf" target="_blank" rel="noopener">Read the note (PDF, 3 p.)</a>
+<span class="muted">R code available on request</span>
+</div></article>
+<article class="proj" id="informel-en" aria-labelledby="informel-en-t">
+<div class="proj-head">
+<p class="kind">Research report</p>
+<h3 id="informel-en-t">The informal economy and its impact on fiscal policy: Peru and Bolivia (2003-2023)</h3>
+<p class="where">HEC Montréal, April 2025, in French, with Demen Toussaint and Malika Saloucou</p>
+</div><div class="proj-body"><div class="story">
+<p class="lbl">The question</p><p class="question">How much tax revenue does informality cost, and did formalization reforms make a difference?</p>
+<p class="lbl">The takeaway</p><p class="headline">One more point of informality means about 0.25 points less tax revenue, as a share of GDP.</p><p>This result stays stable across models. The direct effect of Peru&#x27;s simplified tax regime is not significant: if it works, it is rather indirectly, and only with strong institutions.</p>
+</div><aside class="sheet" aria-label="Fact sheet"><p class="sheet-h">Fact sheet</p><dl>
+<dt>My role</dt><dd>I did the whole quantitative part on my own: dataset, code, estimation and analysis of the results.</dd>
+<dt>Data</dt><dd>Peru and Bolivia panel over 21 years: ILO, OECD, World Bank, governance indicators (WGI).</dd>
+<dt>Method</dt><dd>Ordinary least squares, fixed effects, difference-in-differences.</dd>
+<dt>Tools</dt><dd><ul class="pills"><li>Excel</li><li>R</li><li>plm</li><li>ggplot2</li></ul></dd>
+</dl></aside></div><div class="proj-foot">
+<a class="btn primary" href="docs/Julien_Bono_Economie_informelle_Perou_Bolivie.pdf" target="_blank" rel="noopener">Read the report (PDF, in French)</a>
+<span class="muted">R code available on request</span>
+</div></article>
+<article class="proj" id="tb2-en" aria-labelledby="tb2-en-t">
+<div class="proj-head">
+<p class="kind">Article</p>
+<h3 id="tb2-en-t">The defense economics of the Bayraktar TB2: the export model of Turkey&#x27;s flagship defense product</h3>
+<p class="where">2026, in French, with Noé Champain. Submitted to the Institut Français des Mondes Eurasiatiques</p>
+</div><div class="proj-body"><div class="story">
+<p class="lbl">The question</p><p class="question">Why does a drone that performs below its American and Israeli competitors dominate world exports of armed medium-altitude drones?</p>
+<p class="lbl">The takeaway</p><p class="headline">Seven economic mechanisms, only one of which cannot be reproduced.</p><p>Catching up through civilian components, fast operational learning, an industrial cluster, state support, a demonstration effect, life-cycle lock-in and political rent. The first six can partly be reproduced by other middle powers; the last one cannot.</p>
+</div><aside class="sheet" aria-label="Fact sheet"><p class="sheet-h">Fact sheet</p><dl>
+<dt>Frameworks</dt><dd>Technological catch-up, learning by doing, competitive advantage of nations (Porter), strategic trade, lock-in.</dd>
+</dl></aside></div><div class="proj-foot">
+<span class="muted">Article under review: text available on request.</span>
+</div></article>
+</div></section>
+<section class="skills wrap" id="competences-en" aria-labelledby="competences-en-h"><h2 id="competences-en-h">Skills and background</h2><div class="skill-grid">
+<div><h3>Data and programming</h3><p>R (fixest, tidyverse), Python (pandas), SQL, Stata, SAS. Power BI (DAX), advanced Excel (Power Query, Power Pivot). Bloomberg Market Concepts and Spreadsheet Analysis certificates.</p></div>
+<div><h3>Methods</h3><p>Panel econometrics, fixed effects, difference-in-differences. Building, cleaning and matching databases. Summary notes for decision-making.</p></div>
+<div><h3>Background</h3><p>M.Sc. Applied Economics, HEC Montréal (2024-2026). Bachelor in Management, ICN Business School, with an exchange at ESG UQAM. Internships in management control at Laffort and in banking at Société Générale.</p></div>
+<div><h3>Languages</h3><p>French and Spanish (native), English (fluent), Italian (intermediate).</p></div>
+</div></section>
+<section class="contact" id="contact-en" aria-labelledby="contact-en-h"><div class="wrap"><h2 id="contact-en-h">Get in touch</h2><p>For a position, a question about this work or the code, write to me.</p>
+<p class="contact-links"><a href="mailto:julienbonopro@gmail.com">julienbonopro@gmail.com</a><a href="https://linkedin.com/in/julien-alexandre-bono" target="_blank" rel="noopener">linkedin.com/in/julien-alexandre-bono</a></p></div></section>
+</main>
+<footer class="foot"><div class="wrap">© 2026 Julien Alexandre Bono</div></footer>
+<script>
+(function(){
+  var titles={fr:'Julien Alexandre Bono, économiste',en:'Julien Alexandre Bono, economist'};
+  function setLang(l){
+    document.querySelectorAll('[data-lang]').forEach(function(e){e.hidden=e.getAttribute('data-lang')!==l;});
+    document.querySelectorAll('.lang').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-set')===l?'true':'false');});
+    document.documentElement.lang=l; document.title=titles[l];
+    var s=document.querySelector('.skip'); s.href=l==='en'?'#travaux-en':'#travaux'; s.textContent=l==='en'?'Skip to work':'Aller aux travaux';
+    if(history.replaceState) history.replaceState(null,'',l==='en'?'#en':location.pathname+location.search);
+  }
+  document.querySelectorAll('.lang').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-set'));});});
+  var h=(location.hash||'').toLowerCase(), q=new URLSearchParams(location.search).get('lang');
+  setLang((h==='#en'||q==='en')?'en':'fr');
+})();
+</script>
+</body>
+</html>
