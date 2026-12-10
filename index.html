@@ -119,6 +119,52 @@ figure img{width:100%;max-width:640px;height:auto;border:1px solid var(--rule);b
  .hero{padding-top:40px}
 }
 
+
+@media print{
+ @page{size:letter;margin:14mm 12mm}
+ body{font-size:13px}
+ .top{position:static;border:0}.top .top-r,.skip,.index{display:none!important}
+ .top-in{min-height:0;padding:0}
+ .hero{padding-top:8px;padding-bottom:28px;gap:28px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+ .hero h1{font-size:40px}.role{font-size:16px}.intro{font-size:14px}
+ .work{padding:24px 0 8px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .proj{break-inside:avoid;padding:22px 26px;margin-top:14px}
+ .proj h3{font-size:19px}.featured h3{font-size:21px}
+ .headline,.featured .headline{font-size:18px}.question{font-size:14px;margin-bottom:14px}
+ .proj-body{gap:24px;margin-top:16px}.proj-foot{margin-top:14px;padding-top:12px}
+ figure img{max-width:360px}
+ .skills{padding:24px 0;break-inside:avoid}.skill-grid{gap:16px 24px;margin-top:14px}
+ .work h2,.skills h2,.contact h2{font-size:24px}
+ .contact{padding:24px 0;break-inside:avoid}.foot{padding-bottom:12px}
+ .btn{min-height:30px;padding:0 12px;font-size:13px}
+ a[href^="docs/"]::after{content:" (julienbono.github.io/" attr(href) ")";font-weight:400;font-size:11px}
+ .btn::after{color:inherit}
+}
+
+@media print{
+ .top{display:none!important}
+ .wrap{padding:0 4px!important}
+ .hero{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)!important;padding-top:0!important;padding-bottom:18px!important}
+ .proj-body{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)!important;gap:20px!important}
+ .proj{padding:18px 22px!important}
+ .proj h3,.featured h3{font-size:17px!important}
+ .headline,.featured .headline{font-size:16px!important}
+ .story p,.sheet dd,.question,.lbl,.where,.muted{font-size:12px!important}
+ .sheet{padding:14px 16px!important}.sheet dl{gap:8px!important}
+ .lead{display:none}
+ .work h2{margin-bottom:4px}
+ .skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .skill-grid p{font-size:12px!important}
+ figure img{max-width:300px!important}
+}
+
+@media print{
+ .work,.foot{background:#fff!important}
+ .proj{border-color:#D5DCE4!important;margin-top:10px!important}
+ figure{margin-top:10px!important} figure img{max-width:220px!important}
+ .hero{padding-bottom:10px!important}
+ .work{padding-top:6px!important}
+}
 </style>
 </head>
 <body>
